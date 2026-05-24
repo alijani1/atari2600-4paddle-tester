@@ -103,6 +103,25 @@ stella bin/paddle4.bin
 
 The output is a 4 KB raw NTSC ROM.
 
+> **Stella tip — paddle sensitivity.** When testing with Stella's emulated
+> paddle, the **Analog Paddle: Sensitivity** setting controls how much of the
+> range your input produces. Set it to **75–100%** — too low and the values are
+> clipped, so you won't see the full `00`–`FC` sweep. (Options →
+> Input/Controllers → Paddles.)
+
+---
+
+## Using real paddles & controllers
+
+Want to drive this with actual Atari paddles instead of an emulated one? The
+[**iCode Duo Ultimate**](https://www.icode.com) lets you use all your real Atari
+controllers on a computer — paddles (including **4-player** mode), joysticks,
+trackballs, keypads, driving controllers, and more. It also supports controllers
+from other classic systems: ColecoVision, Intellivision, Vectrex, and Sega.
+
+This tester was developed and verified against real Atari paddles through a Duo
+Ultimate, which reports the full 0–255 range.
+
 ---
 
 ## Repository layout

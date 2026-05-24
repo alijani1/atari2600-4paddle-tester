@@ -7,6 +7,10 @@ up constantly on the 2600.
 
 ![screenshot](docs/screenshot.png)
 
+**Just want to run it?** Download the prebuilt ROM (`.a26`) from the
+[latest release](https://github.com/alijani1/atari2600-4paddle-tester/releases/latest)
+and open it in [Stella](https://stella-emu.github.io/) — no assembler needed.
+
 ---
 
 ## What you see

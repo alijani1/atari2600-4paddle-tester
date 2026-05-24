@@ -7,8 +7,6 @@ up constantly on the 2600.
 
 ![screenshot](docs/screenshot.png)
 
-> Drop a screenshot at `docs/screenshot.png` to show it here.
-
 ---
 
 ## What you see

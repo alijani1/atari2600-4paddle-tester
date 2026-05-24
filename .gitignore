@@ -1,0 +1,5 @@
+# Build output (assembled ROM + DASM list/symbol files)
+bin/
+*.bin
+*.lst
+*.sym

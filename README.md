@@ -151,6 +151,10 @@ overscan) and the cycle-timing notes.
 - Possible follow-ups: a **jitter readout** (max−min of a stationary paddle over
   N frames), and support for **driving controllers** (which are gray-code
   quadrature encoders, read very differently from paddles).
+- Raw RC paddle reads are inherently noisy — temperature, component tolerances,
+  and worn pots all cause jitter. [*Demystifying Atari Paddle Jitter*](https://www.icode.com/demystifying-atari-paddle-jitter-how-the-icode-ultimate-adapter-delivers-the-smoothest-paddle-experience/)
+  breaks down the causes and the filtering (spike rejection, moving average,
+  hysteresis, auto-calibration) the Duo Ultimate uses to smooth it.
 
 ---
 
